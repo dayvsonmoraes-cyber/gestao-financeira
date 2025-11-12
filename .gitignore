@@ -1,0 +1,8 @@
+# Ignorar arquivos tempor rios e dependˆncias 
+__pycache__/ 
+.env 
+node_modules/ 
+*.pyc 
+*.log 
+*.sqlite3 
+.DS_Store 
